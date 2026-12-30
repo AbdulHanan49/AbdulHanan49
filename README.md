@@ -5,6 +5,18 @@
   <img src="https://github.com/user-attachments/assets/1a17d26c-bf53-47a8-abae-67abce31f73a" width="90%"/>
 </div>
 
+<p align="center">
+  Full-stack software engineer in Lahore, Pakistan. I take products from a small idea to production, with the frontend, backend and cloud in one pair of hands, and I stay after launch to keep them fast and reliable.
+</p>
+
+<p align="center">
+  <b>Full-time since April 2025, currently at KCube Solutions. Open to full-time roles and freelance projects.</b>
+</p>
+
+<p align="center">
+  <a href="https://hananaslam.com">Portfolio</a> · <a href="https://www.linkedin.com/in/hanan-aslam-dev">LinkedIn</a> · <a href="mailto:hananaslam90@gmail.com">Email</a>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
