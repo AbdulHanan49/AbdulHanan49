@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&pause=1000&color=06CDFF&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+Software+Engineer;From+idea+to+production;React+%C2%B7+FastAPI+%C2%B7+Azure" alt="Full-Stack Software Engineer" />
-  <br/><br/>
   <img src="https://github.com/user-attachments/assets/1a17d26c-bf53-47a8-abae-67abce31f73a" width="90%"/>
 </div>
 
@@ -16,13 +14,12 @@
 
 ## 👨‍💻 About Me
 
-My first full-time role had no senior engineer to lean on. I was the only developer on Job Wallet, rewriting the frontend and building out the backend alongside the product manager. Six months later I was choosing MixClip's architecture on day one and leading a team of four.
-
-That start shaped how I work. I enjoy the unglamorous parts most products need: background queues, idempotent payment webhooks, and migrations that ship without downtime.
-
-| 🧩 Small teams, wide scope | 🧭 Decisions before the spec is done | 🔭 Still there after the merge |
-| :-- | :-- | :-- |
-| I do my best work where one person touches the database, the API and the UI in the same week. | I'm comfortable choosing an architecture with partial information, and I write down why. | I watch the dashboards after launch and fix what users would only notice later. |
+- 🌱 **Started solo:** my first full-time role had no senior to lean on. I was the only developer on Job Wallet, owning the frontend rewrite and the backend.
+- 🚀 **Now leading:** six months later I chose MixClip's architecture on day one, and I now lead its team of four at KCube.
+- 🧩 **Best fit:** small teams where one person touches the database, the API and the UI in the same week.
+- 🧭 **How I decide:** I'm comfortable choosing an architecture with partial information, and I write down why.
+- 🔭 **After launch:** I watch the dashboards and fix problems before users notice them.
+- ⚙️ **What I enjoy:** the unglamorous parts, like background queues, idempotent payment webhooks and zero-downtime migrations.
 
 ---
 
