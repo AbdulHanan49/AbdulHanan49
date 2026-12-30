@@ -12,14 +12,21 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🌱 **Started solo:** my first full-time role had no senior to lean on. I was the only developer on Job Wallet, owning the frontend rewrite and the backend.
-- 🚀 **Then MixClip:** six months later I joined KCube and chose MixClip's stack and architecture on day one.
-- 🧩 **Best fit:** small teams where one person touches the database, the API and the UI in the same week.
-- 🧭 **How I decide:** I'm comfortable choosing an architecture with partial information, and I write down why.
-- 🔭 **After launch:** I watch the dashboards and fix problems before users notice them.
-- ⚙️ **What I enjoy:** the unglamorous parts, like background queues, idempotent payment webhooks and zero-downtime migrations.
+I build web products end to end: the database, the API and the screen you click on. I'm happiest on small teams where one person gets to touch all three in the same week.
+
+My first full-time job had no senior to lean on. I was the only developer on Job Wallet, rewrote its frontend, built out the backend and worked directly with the product manager. Six months later I joined KCube Solutions, where I work on MixClip in a team of four. I chose its stack and architecture on day one.
+
+Launch day isn't the finish line for me. I keep watching the dashboards and try to fix problems before users notice them. The parts I enjoy most are the unglamorous ones: background queues, idempotent payment webhooks, zero-downtime migrations.
+
+**What I'm looking for**
+- A full-time full-stack role on a product team. AI features are a plus.
+- Freelance projects for clients who need a product taken from idea to production.
+- And one day, a product of my own.
+
+**Education:** BS Software Engineering, FAST-NUCES, 2024\
+**Hobby:** everything, but it depends on my mood.
 
 ---
 
