@@ -14,16 +14,19 @@
 
 ## About Me
 
-I build web products end to end: the database, the API and the screen you click on. I'm happiest on small teams where one person gets to touch all three in the same week.
+**I've never had a senior engineer to ask.** In my first full-time job I was the only developer on Job Wallet: I rewrote its frontend, built out the backend and worked out priorities directly with the product manager. At KCube I joined a team of four and picked MixClip's stack and architecture on day one. Both times, the answers had to come from the code, the dashboards and the people using the product.
 
-My first full-time job had no senior to lean on. I was the only developer on Job Wallet, rewrote its frontend, built out the backend and worked directly with the product manager. Six months later I joined KCube Solutions, where I work on MixClip in a team of four. I chose its stack and architecture on day one.
+That left me with a few rules I actually follow:
 
-Launch day isn't the finish line for me. I keep watching the dashboards and try to fix problems before users notice them. The parts I enjoy most are the unglamorous ones: background queues, idempotent payment webhooks, zero-downtime migrations.
+- **Merged isn't done.** A feature is done when the dashboard is still quiet a month later.
+- **Boring on purpose.** Background queues, idempotent payment webhooks, migrations that never take the site down.
+- **One pair of hands, three layers.** Database, API and screen in the same week. That's where I'm happiest.
 
-**What I'm looking for**
-- A full-time full-stack role on a product team. AI features are a plus.
-- Freelance projects for clients who need a product taken from idea to production.
-- And one day, a product of my own.
+**Where I'm headed**
+
+- A full-time full-stack role on a product team, ideally one shipping AI features.
+- Freelance builds for clients who need an idea taken all the way to production.
+- Eventually, a product of my own.
 
 **Education:** BS Software Engineering, FAST-NUCES, 2024\
 **Hobby:** everything, but it depends on my mood.
