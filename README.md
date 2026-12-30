@@ -21,11 +21,25 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full-Stack Software Engineer** from Lahore, Pakistan 🇵🇰 who loves turning ideas into products that real people use.
+```ts
+const hanan = {
+  role:       "Full-Stack Software Engineer",
+  currently:  "Lead engineer on MixClip @ KCube Solutions",
+  basedIn:    "Lahore, Pakistan · PKT (UTC+5) · remote friendly",
+  experience: "Full-time since April 2025, two SaaS products shipped",
+  stack: {
+    frontend: ["React", "TypeScript", "Vue 3", "Next.js", "Tailwind CSS"],
+    backend:  ["Python", "FastAPI", "Django REST", "PostgreSQL", "Redis", "Celery"],
+    cloud:    ["Azure", "Docker", "GitHub Actions", "Stripe"],
+  },
+  education:  "BS Software Engineering, FAST-NUCES (2024)",
+  openTo:     ["Full-time roles", "Freelance projects"],
+};
+```
 
-I thrive at the intersection of clean architecture and real-world delivery — designing APIs, shaping database schemas, building polished frontends, and wiring up cloud deployments, all in one flow. Since April 2025 I've shipped multiple production SaaS applications across diverse stacks — **React 18, FastAPI, TypeScript, Vue 3, Django REST, PostgreSQL, Docker, and Azure** — and I care as much about the code being maintainable as I do about it actually working.
-
-I'm a **FAST-NUCES SE graduate** who believes the best engineers don't just write code — they take ownership, ask the hard questions, and ship things that matter.
+- 🧭 **I own the whole path:** API design, database schema, frontend and cloud deployment, in one flow.
+- 🛠️ **I build for after launch:** code the next developer can maintain, and products that stay fast in production.
+- 💬 **I ask the hard questions early,** so the team builds the right thing the first time.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AbdulHanan49&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
