@@ -35,7 +35,7 @@ That left me with a few rules I actually follow:
 
 ## Selected Work
 
-<img src="assets/mixclip.png" width="20" height="20" alt="" /> **[MixClip](https://mix-clip.com/en?c=eur)**: AI video editing SaaS · KCube Solutions · Oct 2025 to present
+<img src="assets/mixclip.png" width="20" height="20" alt="" /> **[MixClip](https://mix-clip.com/en)**: AI video editing SaaS · KCube Solutions · Oct 2025 to present
 
 A browser-based video editor with AI subtitles and content help, running on Azure.
 
